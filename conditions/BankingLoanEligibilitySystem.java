@@ -426,3 +426,4 @@ public class BankingLoanEligibilitySystem {
         scanner.close();
     }
 }
+
